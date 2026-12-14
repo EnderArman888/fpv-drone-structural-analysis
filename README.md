@@ -32,6 +32,7 @@ The project covered the complete hardware development loop: parametric CAD model
 ![Me with Rauxa](Me%20with%20the%20drone.jpg)
 
 ## Tools & Methods
-* **CAD:** CATIA V5
+* **CAD:** CATIA V5, ANSYS
+* **Control:** Ardupilot
 * **Composites & FEA:** ANSYS Composite PrepPost (ACP-Pre), ANSYS Mechanical (Static Structural)
 * **Hardware:** Carbon-fiber composite layup, custom electronics integration, and flight testing
